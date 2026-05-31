@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">Bhavya Sengar</h2>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Project Details</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#recommendations">Recommendations</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="about" class="about">
+    <img src="Untitled.jpeg" alt="Profile">
+    <div>
+        <h1>Hello, I'm Bhavya Sengar 👋</h1>
+        <p>
+            A passionate Web Developer and App Developer with experience in
+            HTML, CSS, JavaScript, React, and UI/UX Design. I enjoy creating
+            modern websites and mobile applications that provide excellent user experiences.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <img src="https://icons.veryicon.com/png/o/file-type/file-type-icon-library/html-41.png">
+            <h3>HTML5</h3>
+            <p>Advanced</p>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://icons.veryicon.com/png/o/application/skills-section/css3-5.png">
+            <h3>CSS3</h3>
+            <p>Advanced</p>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://static.vecteezy.com/system/resources/previews/027/127/463/original/javascript-logo-javascript-icon-transparent-free-png.png">
+            <h3>JavaScript</h3>
+            <p>Intermediate</p>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.-u0PVMDbAf1Q7aI6ZHjlYgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
+            <h3>React</h3>
+            <p>Intermediate</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Project Details</h2>
+
+    <div class="project">
+        <h3>E-Commerce Website</h3>
+        <p>Developed a responsive online shopping platform using HTML, CSS and JavaScript.</p>
+    </div>
+
+    <div class="project">
+        <h3>Hospital Management System</h3>
+        <p>Created a web application to manage patients, doctors and appointments efficiently.</p>
+    </div>
+
+    <div class="project">
+        <h3>AI Study Assistant</h3>
+        <p>Built an AI-powered learning assistant that helps students summarize notes and generate quizzes.</p>
+    </div>
+</section>
+
+<section id="recommendations">
+    <h2>Recommendations</h2>
+
+    <div id="recommendation-list">
+
+        <div class="recommendation">
+            "Bhavya consistently delivers high-quality web solutions and innovative ideas."
+        </div>
+
+        <div class="recommendation">
+            "An excellent developer with strong problem-solving and design skills."
+        </div>
+
+        <div class="recommendation">
+            "Very professional, dedicated and always willing to learn new technologies."
+        </div>
+
+    </div>
+
+    <div class="add-recommendation">
+        <h3>Leave a Recommendation</h3>
+
+        <input type="text" id="name" placeholder="Your Name">
+
+        <textarea id="message"
+            placeholder="Write your recommendation"></textarea>
+
+        <button onclick="addRecommendation()">
+            Submit
+        </button>
+    </div>
+</section>
+
+<a href="#top" class="home-btn">🏠</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
